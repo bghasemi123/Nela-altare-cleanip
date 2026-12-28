@@ -1,0 +1,12 @@
+{
+ "JX-VLESS-WS-1": "/ws/7a5a21d9-60f9-4542-943e-7838b90169e1",
+ "JX-VLESS-WS-2": "/stream/4868e537-9fd8-46e9-b63a-f36459d18a81",
+ "JX-TROJAN-WS": "/live/b1dfa4cc-0ed6-4956-b330-8ccb51dc0828",
+ "JX-VMESS-WS": "/gw/3d801b12-a333-452c-b9d5-90ece1a8d68c",
+ "JX-VLESS-HU": "/cdn/cc046fa3-78ec-4619-ac8f-9d6c7a5d0755",
+ "JX-VLESS-WS-1-IP": "/edge/e8b7e744-59b1-4f3e-8960-f951fed8e5d1",
+ "JX-VLESS-WS-2-IP": "/flow/509a9031-ba97-4364-b077-fc465b4246d2",
+ "JX-TROJAN-WS-IP": "/pulse/4281bd74-ce36-4a5c-8fb1-7dcb04489544",
+ "JX-VMESS-WS-IP": "/node/0791cac4-a7b1-4e69-9879-2cafbefa33c3",
+ "JX-VLESS-HU-IP": "/up/0f9ef825-2c0c-4064-b77b-995cb4b47b38"
+}
